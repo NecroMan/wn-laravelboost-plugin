@@ -17,7 +17,7 @@
         }
     ],
     "require": {
-        "laravel/boost": "^1.2"
+        "laravel/boost": "^2.6"
     },
     "support": {
         "issues": "https://github.com/wintercms/wn-laravelboost-plugin/issues",
